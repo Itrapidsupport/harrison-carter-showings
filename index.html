@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Book a Showing · Harrison Carter Group</title>
+<meta name="description" content="Book a private apartment showing with Harrison Carter Group, London, Ontario.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/logo-600.png">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="./" aria-label="Harrison Carter Group - book a showing">
+      <img src="img/logo-600.png" srcset="img/logo-600.png 600w, img/logo-1000.png 960w" sizes="160px" alt="Harrison Carter Group" width="960" height="272">
+    </a>
+    <a class="top__tel" href="tel:+15194738300">(519) 473-8300</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <p class="eyebrow">Private viewings · London, Ontario</p>
+    <h1>Book a showing</h1>
+    <p class="lede">Choose a residence, select a time that suits you, and receive a confirmation with a calendar invitation.</p>
+    <ol class="steps" aria-label="Progress">
+      <li data-s="1" class="is-on"><span>01</span> Residence</li>
+      <li data-s="2"><span>02</span> Date and time</li>
+      <li data-s="3"><span>03</span> Your details</li>
+    </ol>
+  </section>
+
+  <!-- STEP 1 -->
+  <section class="step wrap" id="s1" aria-labelledby="h-s1">
+    <div class="step__head">
+      <h2 id="h-s1"><span class="num">01</span> Select a residence</h2>
+      <div class="filters">
+        <label class="sr" for="q">Search</label>
+        <input id="q" type="search" placeholder="Search address or area" autocomplete="off">
+        <div class="seg" role="group" aria-label="Lease type">
+          <button type="button" class="is-on" data-cat="all">All</button>
+          <button type="button" data-cat="long-term">Long term</button>
+          <button type="button" data-cat="short-term">Short term</button>
+        </div>
+      </div>
+    </div>
+    <p class="count" id="count"></p>
+    <ul class="grid" id="grid"></ul>
+  </section>
+
+  <!-- STEP 2 -->
+  <section class="step wrap" id="s2" hidden aria-labelledby="h-s2">
+    <div class="picked" id="picked"></div>
+    <h2 id="h-s2"><span class="num">02</span> Select a date and time</h2>
+    <p class="hint">All times Eastern. Showings last thirty minutes.</p>
+    <div class="days" id="days" role="listbox" aria-label="Date"></div>
+    <div class="times" id="times" aria-live="polite"></div>
+    <div class="actions"><button type="button" class="link" data-back="1">Change residence</button>
+      <button type="button" class="btn" id="to3" disabled>Continue</button></div>
+  </section>
+
+  <!-- STEP 3 -->
+  <section class="step wrap" id="s3" hidden aria-labelledby="h-s3">
+    <div class="summary" id="summary"></div>
+    <h2 id="h-s3"><span class="num">03</span> Your details</h2>
+    <form id="form" novalidate>
+      <div class="fields">
+        <label class="f f--full"><span>Full name</span><input name="name" autocomplete="name" required minlength="2"></label>
+        <label class="f"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        <label class="f"><span>Email</span><input name="email" type="email" autocomplete="email" inputmode="email" required></label>
+        <label class="f"><span>Number of people attending</span>
+          <select name="people" required><option value="1">1</option><option value="2" selected>2</option><option>3</option><option>4</option><option>5</option><option value="6+">6 or more</option></select></label>
+        <label class="f"><span>Desired move-in date</span><input name="move_in" type="date" required></label>
+        <label class="f f--full"><span>Note <em>optional</em></span><textarea name="note" rows="3" maxlength="600" placeholder="Pets, parking, questions for the agent"></textarea></label>
+        <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="check f--full"><input type="checkbox" name="consent" required>
+          <span>I agree that Harrison Carter Group may contact me about this showing and use these details to arrange it.</span></label>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+      <div class="actions"><button type="button" class="link" data-back="2">Change time</button>
+        <button type="submit" class="btn" id="submit">Confirm showing</button></div>
+    </form>
+  </section>
+
+  <!-- DONE -->
+  <section class="step wrap done" id="s4" hidden aria-labelledby="h-s4" tabindex="-1">
+    <p class="eyebrow">Confirmed</p>
+    <h2 id="h-s4" class="done__h">Your showing is booked.</h2>
+    <p class="lede" id="doneLede"></p>
+    <div class="summary" id="doneSummary"></div>
+    <p class="hint">Add it to your calendar</p>
+    <div class="cal" id="cal"></div>
+    <p class="small">Need to change it? Call <a href="tel:+15194738300">(519) 473-8300</a> or reply to the confirmation email.</p>
+    <div class="actions"><button type="button" class="link" id="again">Book another showing</button></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>Harrison Carter Group</span>
+    <span>4-775 Waterloo Street, London, ON N6A 3W5</span>
+    <a href="https://harrisoncartergroup.com/avaliable-properties-for-rent/" rel="noopener">All listings</a>
+  </div>
+</footer>
+<script src="app.js?v=1"></script>
+</body>
+</html>
