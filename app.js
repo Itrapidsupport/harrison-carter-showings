@@ -153,7 +153,7 @@
     var p = S.prop, el = f.elements;
     var b = {
       id: bookingId(), property: p.name, address: p.address.replace(/, Canada$/, ""), unit: p.unit || "", rent: p.rent_display,
-      beds: p.beds || "", baths: p.baths || "", listing_url: p.listing_url, photo: new URL("img/m/" + p.id + ".jpg", location.href).href, date: S.date, time: S.time,
+      beds: p.beds || "", baths: p.baths || "", listing_url: p.listing_url, photo: new URL("img/e/" + p.id + ".jpg", location.href).href, date: S.date, time: S.time,
       name: el.name.value.trim(), phone: el.phone.value.trim(), email: el.email.value.trim(), people: el.people.value,
       move_in: el.move_in.value, note: el.note.value.trim(), consent: true, website: el.website.value
     };
